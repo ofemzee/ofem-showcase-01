@@ -1,5 +1,19 @@
 /* THE EMBER TABLE — interactions */
 (() => {
+  // Always return to the actual document top. The header is sticky, so it
+  // must not be used as the #top anchor target (it stays pinned while scrolling).
+  const topLinks = document.querySelectorAll('a[href="#top"]');
+  topLinks.forEach((link) => {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, left: 0, behavior: reduceMotion ? "auto" : "smooth" });
+      if (window.location.hash === "#top") {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+    });
+  });
+
   const menuToggle = document.querySelector(".menu-toggle");
   const nav = document.querySelector(".primary-nav");
 
