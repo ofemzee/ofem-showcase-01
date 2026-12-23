@@ -1,30 +1,52 @@
-# OFEM Showcase 01 — The Ember Table
+OFEM Showcase 01 — The Ember Table
 
-A responsive restaurant concept website built with plain HTML, CSS and JavaScript.
+A modern, responsive restaurant website concept designed and developed by OFEM.
 
-## Run locally
-1. Extract the project folder.
-2. Open `index.html` in a browser, or use VS Code Live Server.
-3. An internet connection is needed for Google Fonts and the remote Unsplash demo photographs.
+Project Overview
 
-## Deploy to Vercel
-This is a static site; no build command or framework is required.
-1. Push this folder to a GitHub repository.
-2. In Vercel, choose **Add New → Project** and import the repository.
-3. Framework Preset: **Other**.
-4. Build Command: leave blank.
-5. Output Directory: leave blank (or `.` if prompted).
-6. Deploy.
+The Ember Table is a fictional restaurant based in Lagos, Nigeria. This project demonstrates how a restaurant can present its brand, menu, dining experience and reservation interface through a modern website.
 
-## Included interactions
-- Responsive mobile navigation
-- Menu category filters
-- Reservation form validation and demo confirmation
-- Scroll reveal effects with reduced-motion support
-- Current year in footer
+Live Website: https://ofem-showcase-01.vercel.app
 
-## Important demo notes
-- The Ember Table, its location, menu, prices, contact details and opening hours are fictional portfolio content.
-- The reservation form does not send or store bookings.
-- Replace all sample details, demo email addresses and stock photographs before adapting this project for a real restaurant client.
-- Menu prices are illustrative and not a real offer.
+Technology Stack
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+Features
+
+- Responsive mobile-friendly layout
+- Cream and terracotta visual identity
+- Restaurant introduction and story
+- Interactive food menu with category filters
+- Food photography and editorial layouts
+- Reservation form with client-side validation
+- Mobile navigation
+- Scroll animations
+
+Project Details
+
+Detail| Information
+Project| OFEM Showcase 01
+Website| The Ember Table
+Location| Lagos, Nigeria
+Currency| Nigerian Naira (₦)
+Type| Restaurant website concept
+Developer| OFEM
+Status| Deployed
+
+Important Note
+
+The Ember Table is a fictional demonstration project. The reservation form is a frontend demonstration and does not submit real bookings.
+
+Developer
+
+OFEM — Websites & Digital Design
+
+- GitHub: https://github.com/ofemzee
+- Email: ofemjet@gmail.com
+
+---
+
+Designed and developed as part of the OFEM Showcase portfolio series.
